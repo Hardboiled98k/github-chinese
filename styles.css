@@ -1,0 +1,9 @@
+/* 翻译后的文本样式 */
+.translated {
+    transition: all 0.3s ease;
+}
+
+/* 确保代码块保持原样 */
+pre, code {
+    font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace !important;
+} 
